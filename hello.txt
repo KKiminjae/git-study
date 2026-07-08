@@ -1,5 +1,5 @@
 Hello Git
 Git is fun
-A
+FEATURE
 B
 feature branch
